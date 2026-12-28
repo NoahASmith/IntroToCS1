@@ -28,7 +28,10 @@ print('Hey there and welcome to the calendar program! ')
 year = int(input('What year are you looking for? 1800-2099 '))
 
 while year < 1800 or year > 2099:
-    year = input('Please input a corresponding year. 1800-2099: ')
+    year = int(input('Please input a corresponding year. 1800-2099: '))
+
+#Century years are only leap years when divisible by 400
+is_leap = (year%4 == 0 and year%100 != 0) or year%400 == 0
 
 century_digits = int(str(year)[:2])
 
@@ -56,12 +59,12 @@ elif century_digits == 20:
 
 #Month Value Calculations
 
-if month == monthList[0] and (year%4 != 0):
+if month == monthList[0] and not is_leap:
     value= value +1
-elif month == monthList[1] and (year%4 == 0):
+elif month == monthList[1] and is_leap:
     value= value +3
-    if month == monthList[1] and (year%4 != 0):
-        value= value +4
+elif month == monthList[1] and not is_leap:
+    value= value +4
 elif month == monthList[2] or month == monthList[10]:
     value= value +4
 elif month == monthList[3] or month == monthList[6]:
@@ -82,7 +85,7 @@ elif month == monthList[8] or month == monthList[11]:
 day = 0
 #Days in month
 if month == monthList[1]:
-    if (year%4)==0:
+    if is_leap:
         day = 29
     else:
         day = 28
@@ -191,7 +194,7 @@ if month == monthList[0]:
 elif month == monthList[1]:
     print(headFeb)
     print(' Su   M   T   W   Th  F   S ')
-    if (year%4) == 0:
+    if is_leap:
         if value == 1:
             print(startSun29)
         elif value == 2:
@@ -206,7 +209,7 @@ elif month == monthList[1]:
             print(startFri29)
         elif value == 0:
             print(startSat29)
-    elif (year%4) != 0:
+    else:
         if value == 1:
             print(startSun28)
         elif value == 2:

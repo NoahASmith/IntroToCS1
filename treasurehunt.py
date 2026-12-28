@@ -126,7 +126,6 @@ while grid3 !='done':
 
             else:
                 print('Please input a correct guess.')
-                int(input('Input a guess again.'))
 
 
     elif grid3 == '4x4':
@@ -254,7 +253,6 @@ while grid3 !='done':
 
             else:
                 print('Please input a correct guess.')
-                int(input('Input a guess again.'))
 
 
 
@@ -379,67 +377,67 @@ while grid3 !='done':
                 elif guess==16 and guess not in ans:
                     grid_5x5[3][0]='X'
                     pprint.pprint(grid_5x5)
-                #Number 15
-                elif guess==15 and guess in ans:
+                #Number 17
+                elif guess==17 and guess in ans:
                     grid_5x5[3][1]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==17 and guess not in ans:
                     grid_5x5[3][1]='X'
                     pprint.pprint(grid_5x5)
                 #Number 18
-                elif guess==15 and guess in ans:
+                elif guess==18 and guess in ans:
                     grid_5x5[3][2]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==18 and guess not in ans:
                     grid_5x5[3][2]='X'
                     pprint.pprint(grid_5x5)
                 #Number 19
-                elif guess==15 and guess in ans:
+                elif guess==19 and guess in ans:
                     grid_5x5[3][3]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==19 and guess not in ans:
                     grid_5x5[3][3]='X'
                     pprint.pprint(grid_5x5)
                 #Number 20
-                elif guess==15 and guess in ans:
+                elif guess==20 and guess in ans:
                     grid_5x5[3][4]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==20 and guess not in ans:
                     grid_5x5[3][4]='X'
                     pprint.pprint(grid_5x5)
                 #Number 21
-                elif guess==15 and guess in ans:
+                elif guess==21 and guess in ans:
                     grid_5x5[4][0]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==21 and guess not in ans:
                     grid_5x5[4][0]='X'
                     pprint.pprint(grid_5x5)
                 #Number 22
-                elif guess==15 and guess in ans:
+                elif guess==22 and guess in ans:
                     grid_5x5[4][1]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==22 and guess not in ans:
                     grid_5x5[4][1]='X'
                     pprint.pprint(grid_5x5)
                 #Number 23
-                elif guess==15 and guess in ans:
+                elif guess==23 and guess in ans:
                     grid_5x5[4][2]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==23 and guess not in ans:
                     grid_5x5[4][2]='X'
                     pprint.pprint(grid_5x5)
                 #Number 24
-                elif guess==15 and guess in ans:
+                elif guess==24 and guess in ans:
                     grid_5x5[4][3]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==24 and guess not in ans:
                     grid_5x5[4][3]='X'
                     pprint.pprint(grid_5x5)
                 #Number 25
-                elif guess==15 and guess in ans:
+                elif guess==25 and guess in ans:
                     grid_5x5[4][4]='O'
                     pprint.pprint(grid_5x5)
-                elif guess==16 and guess not in ans:
+                elif guess==25 and guess not in ans:
                     grid_5x5[4][4]='X'
                     pprint.pprint(grid_5x5)
                 guessCount=guessCount-1
@@ -447,12 +445,11 @@ while grid3 !='done':
 
             else:
                 print('Please input a correct guess.')
-                int(input('Input a guess again.'))
 
 
 
-    elif grid3 not in ('3x3, 4x4, 5x5'):
-        grid3 = input('Please input a valid level grid. (press enter)')
+    else:
+        print('Please input a valid level grid.')
     grid3 = input('What level would you like to play? If you are done, type done.')
 
 print('Thank you for playing!')
